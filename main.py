@@ -78,7 +78,7 @@ def main():
             name="TestChapterAgent", 
             llm=llm,
             max_steps=3, # Limit steps for testing
-            chapter_length=1000 # Keep it short
+            chapter_length=300 # Keep it short
         )
         print("ChapterGenerateAgent 初始化完成。")
     except Exception as e:
